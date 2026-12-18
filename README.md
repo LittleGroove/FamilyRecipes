@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" width="128" height="128" alt="FamilyRecipes icon"></p>
+
 # FamilyRecipes
 
 Search your family's recipe collections: cookbooks and recipes saved as PDF, EPUB, Word and
